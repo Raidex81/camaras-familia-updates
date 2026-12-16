@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
+  "versionCode": 8,
+  "versionName": "1.7",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Ampliação com dois dedos em ecrã inteiro e ligação mais estável. Toque em Atualizar agora."
+  "notes": "Uma câmara de cada vez para poupar a ligação do minimercado. Deslize para a esquerda ou direita para mudar de câmara. Toque em Atualizar agora."
 }
