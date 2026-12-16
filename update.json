@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
+  "versionCode": 15,
+  "versionName": "2.4",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Posições guardadas por fotografia: ao tocar numa posição, a câmara volta exatamente à vista guardada. Toque em Atualizar agora."
+  "notes": "Exterior: posições Monica e Escadas. Interior: Caixa e Prateleiras. Mantenha premido 10 segundos para guardar a fotografia da posição. Toque em Atualizar agora."
 }
