@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "2.10",
+  "versionCode": 22,
+  "versionName": "2.11",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Acesso fora de casa já não depende do computador: a porta segura passou para o telemóvel de reserva. Toque em Atualizar agora."
+  "notes": "Novo botão Gravações: veja as gravações guardadas em casa, por câmara e por dia, sem pagar cloud. Ecrã mais simples. Toque em Atualizar agora."
 }
