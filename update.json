@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
+  "versionCode": 13,
+  "versionName": "2.2",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Controlo da câmara a funcionar: setas movem, toque numa posição para ir para lá, prima sem largar 10 segundos para guardar a posição atual nesse botão. Toque em Atualizar agora."
+  "notes": "Posição original e botões de posição a funcionar: a câmara regressa à posição guardada. Toque em Atualizar agora."
 }
