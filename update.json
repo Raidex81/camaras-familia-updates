@@ -1,6 +1,1 @@
-{
-  "versionCode": 4,
-  "versionName": "1.3",
-  "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Nova versão com melhorias de imagem, controlos e atualizações automáticas. Toque em Atualizar agora."
-}
+{"versionCode":5,"versionName":"1.4","apkUrl":"https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk","notes":"Correção: o botão de entrada voltou a funcionar."}
