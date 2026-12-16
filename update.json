@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
+  "versionCode": 14,
+  "versionName": "2.3",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Posição original e botões de posição a funcionar: a câmara regressa à posição guardada. Toque em Atualizar agora."
+  "notes": "Posições guardadas por fotografia: ao tocar numa posição, a câmara volta exatamente à vista guardada. Toque em Atualizar agora."
 }
