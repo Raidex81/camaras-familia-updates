@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
+  "versionCode": 11,
+  "versionName": "2.0",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Melhor para ligações lentas: a imagem mantém-se visível, qualidade Baixa/Alta e aviso pequeno de ligação lenta. Toque em Atualizar agora."
+  "notes": "Vídeo como na Tuya: sem mensagens sobre a imagem e sem interrupções, mesmo com a ligação lenta. Toque em Atualizar agora."
 }
