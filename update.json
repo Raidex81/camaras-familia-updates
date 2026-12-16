@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
+  "versionCode": 12,
+  "versionName": "2.1",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Vídeo como na Tuya: sem mensagens sobre a imagem e sem interrupções, mesmo com a ligação lenta. Toque em Atualizar agora."
+  "notes": "Controlo da câmara a funcionar: setas movem, toque numa posição para ir para lá, prima sem largar 10 segundos para guardar a posição atual nesse botão. Toque em Atualizar agora."
 }
