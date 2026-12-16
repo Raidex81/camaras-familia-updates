@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
+  "versionCode": 9,
+  "versionName": "1.8",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "A aplicação chama-se agora Vigilância Casa Ferreira. Uma câmara de cada vez para poupar a ligação do minimercado: deslize para a esquerda ou direita para mudar de câmara. Toque em Atualizar agora."
+  "notes": "Correção das atualizações automáticas e novo botão Verificar atualizações no ecrã inicial. Toque em Atualizar agora."
 }
