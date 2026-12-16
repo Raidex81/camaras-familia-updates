@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
+  "versionCode": 20,
+  "versionName": "2.9",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Acesso fora de casa com internet móvel, protegido por código. A procura da posição guardada mostra agora o estado. Toque em Atualizar agora."
+  "notes": "Acesso fora de casa já não depende do computador: a porta segura passou para o telemóvel de reserva. Toque em Atualizar agora."
 }
