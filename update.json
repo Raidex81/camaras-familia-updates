@@ -1,6 +1,6 @@
 {
-  "versionCode": 18,
-  "versionName": "2.7",
+  "versionCode": 19,
+  "versionName": "2.8",
   "apkUrl": "https://raw.githubusercontent.com/Raidex81/camaras-familia-updates/main/camaras-familia.apk",
-  "notes": "Posições guardadas: a câmara procura agora a vista guardada em toda a largura, da esquerda à direita, até a encontrar. Toque em Atualizar agora."
+  "notes": "Acesso fora de casa com internet móvel, protegido por código. A procura da posição guardada mostra agora o estado. Toque em Atualizar agora."
 }
